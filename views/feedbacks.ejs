@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>All Feedbacks</title>
+
+</head>
+
+<body>
+
+    <h2>Stored Feedbacks</h2>
+
+    <% feedbacks.forEach(f=> { %>
+
+        <div>
+
+            <h3>
+                <%= f.name %>
+            </h3>
+
+            <p>
+                <%= f.message %>
+            </p>
+
+            <small>
+                <%= f.createdAt.toDateString() %>
+            </small>
+
+            <hr>
+
+        </div>
+
+        <% }) %>
+
+            <br>
+
+            <a href="/">
+                Add New Feedback
+            </a>
+
+</body>
+
+</html>
